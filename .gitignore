@@ -1,0 +1,8 @@
+# Python ignores
+venv/
+__pycache__/
+*.pyc
+
+# Reflex ignores
+.web/
+*.db
